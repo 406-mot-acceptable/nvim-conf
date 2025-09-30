@@ -1,0 +1,32 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+
+# Lazy.nvim lock file (can be regenerated)
+lazy-lock.json
+
+# Undo files
+undodir/
+*.un~
+
+# Swap files
+*.swp
+*.swo
+*~
+
+# Session files
+Session.vim
+.session
+
+# Plugin data directories
+.luarc.json
+.stylua.toml
+
+# OS-specific
+.DS_Store
+Thumbs.db
