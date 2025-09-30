@@ -1,5 +1,5 @@
 -- Colorscheme configuration
--- Using catppuccin-latte (light theme with pastel colors)
+-- Using catppuccin-mocha (dark theme with nice colors)
 return {
   -- Add catppuccin colorscheme
   {
@@ -7,7 +7,7 @@ return {
     name = "catppuccin",
     priority = 1000,
     opts = {
-      flavour = "latte", -- latte, frappe, macchiato, mocha
+      flavour = "mocha", -- latte, frappe, macchiato, mocha
       transparent_background = false,
       term_colors = true,
       styles = {

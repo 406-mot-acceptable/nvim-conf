@@ -123,7 +123,7 @@ return {
 
   -- Configure Mason to auto-install language servers and tools
   {
-    "williamboman/mason.nvim",
+    "mason-org/mason.nvim",
     opts = {
       ensure_installed = {
         -- Language servers
